@@ -1,0 +1,198 @@
+{
+  "info": {
+    "name": "Amer Karim Study Tools Health Check",
+    "description": "Checks that each Amer Karim study tool is up, answers fast and carries its branding. Unofficial student tooling.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Study Planner",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amer-karim-study-planner.vercel.app"
+      }
+    },
+    {
+      "name": "Team Streak",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amer-karim-team-streak.vercel.app"
+      }
+    },
+    {
+      "name": "Timed Quiz",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amer-karim-timed-quiz.vercel.app"
+      }
+    },
+    {
+      "name": "Circuit Solver",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amerkarim114-hab.github.io/Amer-Karim-Circuit-Solver/"
+      }
+    },
+    {
+      "name": "Sig-Fig Rounder",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amerkarim114-hab.github.io/Amer-Karim-Sig-Fig-Rounder/"
+      }
+    },
+    {
+      "name": "Linear System Solver",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amerkarim114-hab.github.io/Amer-Karim-Linear-System-Solver/"
+      }
+    },
+    {
+      "name": "Circuit Solver (HF)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amerkarim114-amer-karim-circuit-solver.static.hf.space/"
+      }
+    },
+    {
+      "name": "Sig-Fig Rounder (HF)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amerkarim114-amer-karim-sig-fig-rounder.static.hf.space/"
+      }
+    },
+    {
+      "name": "Linear System Solver (HF)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function(){ pm.response.to.have.status(200); });",
+              "pm.test('responds under 3000 ms', function(){ pm.expect(pm.response.responseTime).to.be.below(3000); });",
+              "pm.test('is an HTML page with Amer Karim', function(){ pm.expect(pm.response.text()).to.include('Amer Karim'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://amerkarim114-amer-karim-linear-system-solver.static.hf.space/"
+      }
+    }
+  ]
+}
