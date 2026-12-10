@@ -1,0 +1,98 @@
+{
+ "targets": [
+  {
+   "name": "Study Planner",
+   "url": "https://amer-karim-study-planner.vercel.app",
+   "marker": "Amer Karim",
+   "budgetMs": 3000
+  },
+  {
+   "name": "Team Streak",
+   "url": "https://amer-karim-team-streak.vercel.app",
+   "marker": "Amer Karim",
+   "budgetMs": 3000
+  },
+  {
+   "name": "Timed Quiz",
+   "url": "https://amer-karim-timed-quiz.vercel.app",
+   "marker": "Amer Karim",
+   "budgetMs": 3000
+  },
+  {
+   "name": "Circuit Solver",
+   "url": "https://amerkarim114-hab.github.io/Amer-Karim-Circuit-Solver/",
+   "marker": "Amer Karim",
+   "budgetMs": 3000
+  },
+  {
+   "name": "Sig-Fig Rounder",
+   "url": "https://amerkarim114-hab.github.io/Amer-Karim-Sig-Fig-Rounder/",
+   "marker": "Amer Karim",
+   "budgetMs": 3000
+  },
+  {
+   "name": "Linear System Solver",
+   "url": "https://amerkarim114-hab.github.io/Amer-Karim-Linear-System-Solver/",
+   "marker": "Amer Karim",
+   "budgetMs": 3000
+  },
+  {
+   "name": "Circuit Solver (HF)",
+   "url": "https://amerkarim114-amer-karim-circuit-solver.static.hf.space/",
+   "marker": "Amer Karim",
+   "budgetMs": 5000
+  },
+  {
+   "name": "Sig-Fig Rounder (HF)",
+   "url": "https://amerkarim114-amer-karim-sig-fig-rounder.static.hf.space/",
+   "marker": "Amer Karim",
+   "budgetMs": 5000
+  },
+  {
+   "name": "Linear System Solver (HF)",
+   "url": "https://amerkarim114-amer-karim-linear-system-solver.static.hf.space/",
+   "marker": "Amer Karim",
+   "budgetMs": 5000
+  }
+ ],
+ "sample": {
+  "note": "A sample run of the same checker against a local fixture server: two clean passes, one slow page, one page that lost its branding, one server error.",
+  "results": [
+   {
+    "name": "Study Planner",
+    "ok": true,
+    "status": 200,
+    "ms": 37,
+    "reason": null
+   },
+   {
+    "name": "Timed Quiz",
+    "ok": true,
+    "status": 200,
+    "ms": 68,
+    "reason": null
+   },
+   {
+    "name": "Circuit Solver",
+    "ok": false,
+    "status": 200,
+    "ms": 13,
+    "reason": "the page does not contain \"Amer Karim\""
+   },
+   {
+    "name": "Team Streak",
+    "ok": false,
+    "status": 500,
+    "ms": 6,
+    "reason": "answered 500, not 200"
+   },
+   {
+    "name": "Sig-Fig Rounder",
+    "ok": false,
+    "status": 200,
+    "ms": 403,
+    "reason": "slow: 403 ms over a 300 ms budget"
+   }
+  ]
+ }
+}
