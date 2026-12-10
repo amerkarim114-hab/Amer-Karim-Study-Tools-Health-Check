@@ -1,0 +1,14 @@
+{
+  "name": "amer-karim-study-tools-health-check",
+  "version": "2.0.0",
+  "description": "Checks that every Amer Karim study tool is up, fast and carrying its branding.",
+  "license": "MIT",
+  "author": "Amer Karim",
+  "bin": { "health-check": "bin/health-check.js" },
+  "scripts": {
+    "start": "node bin/health-check.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "private": true
+}
