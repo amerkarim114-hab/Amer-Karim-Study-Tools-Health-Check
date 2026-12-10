@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["18", "20", "22"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Node version
+        run: node --version
+
+      - name: Syntax check every file
+        run: |
+          node --check bin/health-check.js
+          node --check src/check.js
+          node --check src/targets.js
+          node --check tools/gen_demo.js
+
+      - name: Test suite
+        run: npm test
+
+      - name: Build the demo data
+        run: node tools/gen_demo.js --out /tmp/demo_data.json
+
+      - name: The demo data must hold the targets and a sample run
+        run: |
+          node -e '
+            const d = require("/tmp/demo_data.json");
+            if (!Array.isArray(d.targets) || d.targets.length < 9) throw new Error("targets missing");
+            if (!d.sample || d.sample.results.length !== 5) throw new Error("sample run missing");
+            const passed = d.sample.results.filter(r => r.ok).length;
+            const failed = d.sample.results.length - passed;
+            if (passed !== 2 || failed !== 3) throw new Error(`sample run expected 2 pass / 3 fail, got ${passed}/${failed}`);
+            console.log("demo data ok:", d.targets.length, "targets,", passed, "pass,", failed, "fail in the sample");
+          '
+
+      - name: The command line answers
+        run: |
+          node bin/health-check.js --list
+          node bin/health-check.js --help
+          if node bin/health-check.js --nope; then echo "an unknown flag must fail"; exit 1; fi
+          echo "cli ok"
