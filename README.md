@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 # Amer Karim Study Tools Health Check
 
 One command that asks every live Amer Karim study tool the same three questions: does it answer 200, does it answer inside its time budget, and does the page still carry its branding? A tool that fails gets a plain reason, and the run exits non-zero so a cron job or a CI step notices.
